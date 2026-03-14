@@ -21,4 +21,4 @@ RUN SECRET_KEY=dummy-secret-key-for-build python manage.py collectstatic --noinp
 
 EXPOSE 8000
 
-CMD gunicorn ai_skincare_dupe_finder.wsgi:application --bind 0.0.0.0:$PORT
+CMD ["gunicorn", "ai_skincare_dupe_finder.wsgi:application", "--bind", "0.0.0.0:8000", "--workers", "2"]
