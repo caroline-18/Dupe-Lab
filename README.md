@@ -2,6 +2,8 @@
 
 A production-ready Django web application that uses machine learning to analyze skincare product ingredient compositions and recommend cheaper alternatives (dupes).
 
+Demo Link: [![Live Demo](https://img.shields.io/badge/Live_Demo-Launch_Dupe_Lab-brightgreen?style=for-the-badge)](https://dupe-lab-d4h1.onrender.com/)
+
 ---
 
 ## ✨ Features
